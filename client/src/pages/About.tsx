@@ -1,0 +1,176 @@
+import { MapPin, Phone, Instagram } from 'lucide-react';
+import { Link } from 'wouter';
+
+export default function About() {
+  const differentials = [
+    {
+      title: 'Atendimento Direto com o Advogado',
+      description: 'Você não fala com secretárias ou assistentes. Seu caso é atendido pessoalmente pelo advogado.'
+    },
+    {
+      title: 'Análise Individualizada de Cada Caso',
+      description: 'Não existem soluções genéricas. Cada situação é analisada em profundidade para encontrar a melhor estratégia.'
+    },
+    {
+      title: 'Atuação Estratégica',
+      description: 'Não apenas reativa, mas proativa. Antecipamos problemas e buscamos as melhores soluções.'
+    },
+    {
+      title: 'Comunicação Clara e Transparência',
+      description: 'Você sempre saberá o que está acontecendo com seu caso. Explicamos em linguagem clara.'
+    },
+    {
+      title: 'Compromisso com o Cliente',
+      description: 'Seu sucesso é nosso sucesso. Trabalhamos com dedicação total para proteger seus direitos.'
+    }
+  ];
+
+  return (
+    <div className="min-h-screen">
+      {/* Header */}
+      <section className="bg-gradient-to-br from-[#1a2847] to-[#0f1620] text-white py-16 md:py-24">
+        <div className="container">
+          <h1 className="font-serif text-5xl md:text-6xl font-bold mb-4">O Escritório</h1>
+          <p className="text-xl text-gray-200 max-w-2xl">
+            Conheça nosso profissional e nossa filosofia de trabalho
+          </p>
+        </div>
+      </section>
+
+      {/* Main Content */}
+      <section className="section-py bg-white">
+        <div className="container">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-16">
+            <div>
+              <img
+                src="https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/RDuscIyc4ixCpAIw2l9mhy-img-2_1770310630000_na1fn_bGF3eWVyLXBvcnRyYWl0.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvbjgxTlVWU2h5WFZyNHkxaExieDlxcC9zYW5kYm94L1JEdXNjSXljNGl4Q3BBSXcybDltaHktaW1nLTJfMTc3MDMxMDYzMDAwMF9uYTFmbl9iR0YzZVdWeUxYQnZjblJ5WVdsMC5wbmc_eC1vc3MtcHJvY2Vzcz1pbWFnZS9yZXNpemUsd18xOTIwLGhfMTkyMC9mb3JtYXQsd2VicC9xdWFsaXR5LHFfODAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=gFkeo~fWvSgnPJPyYGZk3yLGZoDqdaoTOxLChccZDLug71aIGerefK~fz~4DbWzcT9uagpeEeu7XqUiXQqErrp9hzHSoKh4Pu8tf916u5fqS3dzpbDTxqPvrcpkSS6pnWjogKdWzOzg-lw1lzCsXmoFGBtzD98Kvm4Bmy8qUyeLkp4ZXOi13BwvRb82CCVVHCquaJjvc-xaRj0AjygrI4ydABgld1txa4N81vWVXUVQsK4D6m35UWYvHlbXb2aDyLG-1nCLbp0T5FjgcwydAGhCIqkMHP6q1KX~V72lDESfgXDWaJBObhjrVH1TzLBvj9DCdVpYWSSknbqfuXd-8sw__"
+                alt="Wilker Tezoto Ferreira"
+                className="rounded-lg shadow-2xl"
+              />
+            </div>
+
+            <div>
+              <h2 className="font-serif text-4xl md:text-5xl font-bold text-[#1a2847] mb-2">
+                Wilker Tezoto Ferreira
+              </h2>
+              <p className="text-[#5b9bd5] font-semibold text-lg mb-6">
+                OAB SP 411.063
+              </p>
+
+              <p className="text-gray-600 text-lg leading-relaxed mb-6">
+                Com formação sólida em Direito e experiência comprovada em diversas áreas jurídicas, Wilker Tezoto Ferreira dedica-se a oferecer assessoria jurídica de excelência. Sua atuação é marcada pela dedicação ao cliente, análise estratégica de cada caso e compromisso com resultados que protejam verdadeiramente seus interesses.
+              </p>
+
+              <p className="text-gray-600 text-lg leading-relaxed">
+                Acredita que a melhor relação entre advogado e cliente é aquela baseada em confiança, transparência e comunicação clara. Por isso, oferece atendimento direto e acompanhamento próximo em todas as etapas do processo.
+              </p>
+            </div>
+          </div>
+
+          {/* Diferenciais */}
+          <div className="mb-16">
+            <h3 className="font-serif text-4xl md:text-5xl font-bold text-[#1a2847] mb-12 text-center">
+              Por Que Nos Escolher?
+            </h3>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {differentials.map((item, index) => (
+                <div key={index} className="card-depth p-8">
+                  <h4 className="font-serif text-lg font-bold text-[#1a2847] mb-3">
+                    {item.title}
+                  </h4>
+                  <p className="text-gray-600 leading-relaxed">
+                    {item.description}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Localização */}
+          <div className="bg-[#f9fafb] rounded-lg p-8 md:p-12">
+            <h3 className="font-serif text-3xl md:text-4xl font-bold text-[#1a2847] mb-8">
+              Localização
+            </h3>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div>
+                <div className="flex items-start gap-4 mb-6">
+                  <MapPin size={24} className="text-[#5b9bd5] flex-shrink-0 mt-1" />
+                  <div>
+                    <h4 className="font-serif font-bold text-[#1a2847] mb-2">Endereço</h4>
+                    <p className="text-gray-600 leading-relaxed">
+                      Praça Vieira do Couto, 90, Conj. 01<br />
+                      Jardim Vila Formosa<br />
+                      São Paulo, SP<br />
+                      CEP 03470-010
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4 mb-6">
+                  <Phone size={24} className="text-[#5b9bd5] flex-shrink-0 mt-1" />
+                  <div>
+                    <h4 className="font-serif font-bold text-[#1a2847] mb-2">Contato</h4>
+                    <a href="tel:+5511978960781" className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium">
+                      (11) 97896-0781
+                    </a>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4">
+                  <Instagram size={24} className="text-[#5b9bd5] flex-shrink-0 mt-1" />
+                  <div>
+                    <h4 className="font-serif font-bold text-[#1a2847] mb-2">Instagram</h4>
+                    <a
+                      href="https://www.instagram.com/wilker_tezoto_adv"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium"
+                    >
+                      @wilker_tezoto_adv
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg p-6">
+                <p className="text-gray-600 mb-4">
+                  Horário de Funcionamento:
+                </p>
+                <ul className="space-y-2 text-gray-600">
+                  <li>
+                    <strong>Segunda a Sexta:</strong> 09:00 - 18:00
+                  </li>
+                  <li>
+                    <strong>Sábado e Domingo:</strong> Fechado
+                  </li>
+                </ul>
+                <p className="text-gray-600 mt-6 text-sm">
+                  Agende sua consulta através do WhatsApp ou formulário de contato
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="section-py bg-gradient-to-r from-[#1a2847] to-[#3d5a80] text-white">
+        <div className="container text-center">
+          <h2 className="font-serif text-4xl md:text-5xl font-bold mb-6">
+            Pronto para Começar?
+          </h2>
+          <p className="text-xl text-gray-100 mb-8 max-w-2xl mx-auto">
+            Entre em contato conosco e agende sua consulta
+          </p>
+          <Link href="/contato">
+            <a className="btn-secondary inline-flex items-center gap-2">
+              Agendar Consulta
+            </a>
+          </Link>
+        </div>
+      </section>
+    </div>
+  );
+}

@@ -6,7 +6,7 @@ export default function PracticeAreas() {
     {
       id: 'civil',
       title: 'Direito Civil',
-      description: 'O Direito Civil é a base do ordenamento jurídico, regulando as relações entre pessoas, contratos, propriedade e responsabilidade. Oferecemos consultoria e representação em todas as questões civis.',
+      description: 'O Direito Civil é a base do ordenamento jurídico, regulando as relações entre pessoas, contratos, propriedade e responsabilidade. Oferecemos consultoria e representação em todas as questões civis.\n\nPodemos solucionar questões como direito de família, direito contratual, responsabilidade civil, entre outras.\n\nSomos especializados em elaboração de contratos e na defesa dos direitos dos clientes em processos judiciais.',
       specialties: [
         'Elaboração, revisão e análise de contratos',
         'Ações de indenização por danos morais e materiais',

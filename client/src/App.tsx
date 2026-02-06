@@ -24,7 +24,7 @@ function Router() {
           <Route path={"/"} component={Home} />
           <Route path={"/servicos"} component={Services} />
           <Route path={"/escritorio"} component={About} />
-          <Route path={"/areas"} component={PracticeAreas} />
+          <Route path={"/areas-atuacao"} component={PracticeAreas} />
           <Route path={"/blog"} component={Blog} />
           <Route path={"/contato"} component={Contact} />
           <Route path={"/404"} component={NotFound} />
@@ -43,6 +43,7 @@ function App() {
     <ErrorBoundary>
       <ThemeProvider
         defaultTheme="light"
+        // switchable
       >
         <TooltipProvider>
           <Toaster />

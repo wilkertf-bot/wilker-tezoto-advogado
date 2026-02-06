@@ -1,4 +1,5 @@
 import { ArrowRight } from 'lucide-react';
+import { Link } from 'wouter';
 
 export default function Blog() {
   const articles = [
@@ -105,13 +106,10 @@ export default function Blog() {
           <p className="text-xl text-gray-100 mb-8 max-w-2xl mx-auto">
             Entre em contato conosco e esclareça suas questões jurídicas
           </p>
-          <a
-            href="/contato"
-            className="btn-secondary inline-flex items-center gap-2"
-          >
+          <Link href="/contato" className="btn-secondary inline-flex items-center gap-2">
             Agendar Consulta
             <ArrowRight size={20} />
-          </a>
+          </Link>
         </div>
       </section>
     </div>

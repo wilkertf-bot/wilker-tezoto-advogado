@@ -79,10 +79,17 @@ export default function Blog() {
                   </p>
 
                   {/* Read More Link */}
-                  <button className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors">
-                    Leia Mais
-                    <ArrowRight size={16} />
-                  </button>
+                  {article.id === 2 ? (
+                    <Link href="/blog/divorcio" className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors">
+                      Leia Mais
+                      <ArrowRight size={16} />
+                    </Link>
+                  ) : (
+                    <button className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors">
+                      Leia Mais
+                      <ArrowRight size={16} />
+                    </button>
+                  )}
                 </div>
               </article>
             ))}

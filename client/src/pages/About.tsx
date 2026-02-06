@@ -43,7 +43,7 @@ export default function About() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-16">
             <div>
               <img
-                src="https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/RDuscIyc4ixCpAIw2l9mhy-img-2_1770310630000_na1fn_bGF3eWVyLXBvcnRyYWl0.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvbjgxTlVWU2h5WFZyNHkxaExieDlxcC9zYW5kYm94L1JEdXNjSXljNGl4Q3BBSXcybDltaHktaW1nLTJfMTc3MDMxMDYzMDAwMF9uYTFmbl9iR0YzZVdWeUxYQnZjblJ5WVdsMC5wbmc_eC1vc3MtcHJvY2Vzcz1pbWFnZS9yZXNpemUsd18xOTIwLGhfMTkyMC9mb3JtYXQsd2VicC9xdWFsaXR5LHFfODAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=gFkeo~fWvSgnPJPyYGZk3yLGZoDqdaoTOxLChccZDLug71aIGerefK~fz~4DbWzcT9uagpeEeu7XqUiXQqErrp9hzHSoKh4Pu8tf916u5fqS3dzpbDTxqPvrcpkSS6pnWjogKdWzOzg-lw1lzCsXmoFGBtzD98Kvm4Bmy8qUyeLkp4ZXOi13BwvRb82CCVVHCquaJjvc-xaRj0AjygrI4ydABgld1txa4N81vWVXUVQsK4D6m35UWYvHlbXb2aDyLG-1nCLbp0T5FjgcwydAGhCIqkMHP6q1KX~V72lDESfgXDWaJBObhjrVH1TzLBvj9DCdVpYWSSknbqfuXd-8sw__"
+                src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663241351756/GdDWKNrGUSVnjfoI.jpeg"
                 alt="Wilker Tezoto Ferreira"
                 className="rounded-lg shadow-2xl"
               />

@@ -21,6 +21,14 @@ export default function Blog() {
     },
     {
       id: 3,
+      title: 'Pensão Alimentícia: Direitos e Deveres',
+      date: '12 de Janeiro de 2026',
+      category: 'Direito de Família',
+      excerpt: 'Entenda como funciona a pensão alimentícia, quem tem direito e como calcular o valor justo.',
+      image: 'https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/RDuscIyc4ixCpAIw2l9mhy-img-3_1770310622000_na1fn_anVzdGljZS1hYnN0cmFjdA.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvbjgxTlVWU2h5WFZyNHkxaExieDlxcC9zYW5kYm94L1JEdXNjSXljNGl4Q3BBSXcybDltaHktaW1nLTNfMTc3MDMxMDYyMjAwMF9uYTFmbl9hblZ6ZEdsalpTMWhZbk4wY21GamRBLnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSx3XzE5MjAsaF8xOTIwL2Zvcm1hdCx3ZWJwL3F1YWxpdHkscV84MCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc2MTYwMH19fV19&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=Pq1NH1XapsSlEta4B8ZEwJZzIbI5cCxBLEVnhoGLjZ4zp-dJNaZXXafoBQXAdeah7qqHA~k9FzEvNLdDk-doO9z2M8scsWGvlWMrLtRmGL7oyDMMg8D1rvBZNtJSwlb2vVatECXlxEAvq4qu6ZX~lyk11aluiQEzi1SWflCzhhF-lrppKgwwrNb6fIawZPAyVKp2StDfpIEBYbSoAJBkVwngIKB2IUA6aglZ4xOi8zAb3IcGPMvJiJY0hJRho-wjfBW5nm991Q38XYnnyyfz6NEk5cgSrQVWryIY9RjAu-sLM-GX3tEWjGwEcBQNLXawh8Mf4BzQDCRA-bpJVZHm3A__'
+    },
+    {
+      id: 4,
       title: 'Infrações de Trânsito: Como se defender',
       date: '05 de Janeiro de 2026',
       category: 'Direito de Trânsito',
@@ -81,6 +89,11 @@ export default function Blog() {
                   {/* Read More Link */}
                   {article.id === 2 ? (
                     <Link href="/blog/divorcio" className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors">
+                      Leia Mais
+                      <ArrowRight size={16} />
+                    </Link>
+                  ) : article.id === 3 ? (
+                    <Link href="/blog/pensao-alimenticia" className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors">
                       Leia Mais
                       <ArrowRight size={16} />
                     </Link>

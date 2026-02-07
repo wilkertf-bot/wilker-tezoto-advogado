@@ -13,6 +13,7 @@ import About from "./pages/About";
 import PracticeAreas from "./pages/PracticeAreas";
 import Blog from "./pages/Blog";
 import BlogPost from "./pages/BlogPost";
+import BlogPostPensao from "./pages/BlogPostPensao";
 import Contact from "./pages/Contact";
 
 
@@ -28,6 +29,7 @@ function Router() {
           <Route path={"/areas-atuacao"} component={PracticeAreas} />
           <Route path={"/blog"} component={Blog} />
           <Route path={"/blog/divorcio"} component={BlogPost} />
+          <Route path={"/blog/pensao-alimenticia"} component={BlogPostPensao} />
           <Route path={"/contato"} component={Contact} />
           <Route path={"/404"} component={NotFound} />
           {/* Final fallback route */}

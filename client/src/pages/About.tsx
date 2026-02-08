@@ -87,6 +87,59 @@ export default function About() {
             </div>
           </div>
 
+          {/* Mission, Vision, Values */}
+          <div className="mb-16">
+            <div className="text-center mb-16">
+              <h3 className="font-serif text-4xl md:text-5xl font-bold text-[#1a2847] mb-4">
+                Nossa Filosofia
+              </h3>
+              <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+                Os pilares que guiam nossa atuação profissional
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              {/* Mission */}
+              <div className="card-depth p-8 text-center">
+                <div className="flex justify-center mb-6">
+                  <Handshake size={48} className="text-[#5b9bd5]" />
+                </div>
+                <h4 className="font-serif text-2xl font-bold text-[#1a2847] mb-4">
+                  Missão
+                </h4>
+                <p className="text-gray-600 leading-relaxed">
+                  Total satisfação de nossos clientes, dentro dos mais estreitos valores éticos, eficazes e qualitativos.
+                </p>
+              </div>
+
+              {/* Vision */}
+              <div className="card-depth p-8 text-center">
+                <div className="flex justify-center mb-6">
+                  <Search size={48} className="text-[#5b9bd5]" />
+                </div>
+                <h4 className="font-serif text-2xl font-bold text-[#1a2847] mb-4">
+                  Visão
+                </h4>
+                <p className="text-gray-600 leading-relaxed">
+                  Ser referência na excelência e efetividade na solução de problemas jurídicos dos nossos clientes.
+                </p>
+              </div>
+
+              {/* Values */}
+              <div className="card-depth p-8 text-center">
+                <div className="flex justify-center mb-6">
+                  <Scale size={48} className="text-[#5b9bd5]" />
+                </div>
+                <h4 className="font-serif text-2xl font-bold text-[#1a2847] mb-4">
+                  Valores
+                </h4>
+                <p className="text-gray-600 leading-relaxed">
+                  Honestidade, comprometimento, profissionalismo qualidade e dedicação SEMPRE!
+                </p>
+              </div>
+            </div>
+          </div>
+
           {/* Localização */}
           <div className="bg-[#f9fafb] rounded-lg p-8 md:p-12">
             <h3 className="font-serif text-3xl md:text-4xl font-bold text-[#1a2847] mb-8">
@@ -150,61 +203,6 @@ export default function About() {
                   Agende sua consulta através do WhatsApp ou formulário de contato
                 </p>
               </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Mission, Vision, Values */}
-      <section className="section-py bg-gradient-to-br from-[#f9fafb] to-[#f3f4f6]">
-        <div className="container">
-          <div className="text-center mb-16">
-            <h2 className="font-serif text-4xl md:text-5xl font-bold text-[#1a2847] mb-4">
-              Nossa Filosofia
-            </h2>
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              Os pilares que guiam nossa atuação profissional
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {/* Mission */}
-            <div className="card-depth p-8 text-center">
-              <div className="flex justify-center mb-6">
-                <Handshake size={48} className="text-[#5b9bd5]" />
-              </div>
-              <h3 className="font-serif text-2xl font-bold text-[#1a2847] mb-4">
-                Missão
-              </h3>
-              <p className="text-gray-600 leading-relaxed">
-                Total satisfação de nossos clientes, dentro dos mais estreitos valores éticos, eficazes e qualitativos.
-              </p>
-            </div>
-
-            {/* Vision */}
-            <div className="card-depth p-8 text-center">
-              <div className="flex justify-center mb-6">
-                <Search size={48} className="text-[#5b9bd5]" />
-              </div>
-              <h3 className="font-serif text-2xl font-bold text-[#1a2847] mb-4">
-                Visão
-              </h3>
-              <p className="text-gray-600 leading-relaxed">
-                Ser referência na excelência e efetividade na solução de problemas jurídicos dos nossos clientes.
-              </p>
-            </div>
-
-            {/* Values */}
-            <div className="card-depth p-8 text-center">
-              <div className="flex justify-center mb-6">
-                <Scale size={48} className="text-[#5b9bd5]" />
-              </div>
-              <h3 className="font-serif text-2xl font-bold text-[#1a2847] mb-4">
-                Valores
-              </h3>
-              <p className="text-gray-600 leading-relaxed">
-                Honestidade, comprometimento, profissionalismo qualidade e dedicação SEMPRE!
-              </p>
             </div>
           </div>
         </div>

@@ -189,12 +189,12 @@ export default function Blog() {
                       <ArrowRight size={16} />
                     </Link>
                   ) : article.id === 9 ? (
-                    <Link href="/blog/fraude" className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors">
+                    <Link href="/blog/golpes-digitais" className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors">
                       Leia Mais
                       <ArrowRight size={16} />
                     </Link>
                   ) : article.id === 10 ? (
-                    <Link href="/blog/superendividamento" className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors">
+                    <Link href="/blog/superendividamento-novo" className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors">
                       Leia Mais
                       <ArrowRight size={16} />
                     </Link>

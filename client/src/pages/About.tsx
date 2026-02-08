@@ -1,4 +1,4 @@
-import { MapPin, Phone, Instagram } from 'lucide-react';
+import { MapPin, Phone, Instagram, Handshake, Search, Scale } from 'lucide-react';
 import { Link } from 'wouter';
 
 export default function About() {
@@ -155,6 +155,61 @@ export default function About() {
         </div>
       </section>
 
+      {/* Mission, Vision, Values */}
+      <section className="section-py bg-gradient-to-br from-[#f9fafb] to-[#f3f4f6]">
+        <div className="container">
+          <div className="text-center mb-16">
+            <h2 className="font-serif text-4xl md:text-5xl font-bold text-[#1a2847] mb-4">
+              Nossa Filosofia
+            </h2>
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+              Os pilares que guiam nossa atuação profissional
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {/* Mission */}
+            <div className="card-depth p-8 text-center">
+              <div className="flex justify-center mb-6">
+                <Handshake size={48} className="text-[#5b9bd5]" />
+              </div>
+              <h3 className="font-serif text-2xl font-bold text-[#1a2847] mb-4">
+                Missão
+              </h3>
+              <p className="text-gray-600 leading-relaxed">
+                Total satisfação de nossos clientes, dentro dos mais estreitos valores éticos, eficazes e qualitativos.
+              </p>
+            </div>
+
+            {/* Vision */}
+            <div className="card-depth p-8 text-center">
+              <div className="flex justify-center mb-6">
+                <Search size={48} className="text-[#5b9bd5]" />
+              </div>
+              <h3 className="font-serif text-2xl font-bold text-[#1a2847] mb-4">
+                Visão
+              </h3>
+              <p className="text-gray-600 leading-relaxed">
+                Ser referência na excelência e efetividade na solução de problemas jurídicos dos nossos clientes.
+              </p>
+            </div>
+
+            {/* Values */}
+            <div className="card-depth p-8 text-center">
+              <div className="flex justify-center mb-6">
+                <Scale size={48} className="text-[#5b9bd5]" />
+              </div>
+              <h3 className="font-serif text-2xl font-bold text-[#1a2847] mb-4">
+                Valores
+              </h3>
+              <p className="text-gray-600 leading-relaxed">
+                Honestidade, comprometimento, profissionalismo qualidade e dedicação SEMPRE!
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* CTA */}
       <section className="section-py bg-gradient-to-r from-[#1a2847] to-[#3d5a80] text-white">
         <div className="container text-center">
@@ -164,10 +219,8 @@ export default function About() {
           <p className="text-xl text-gray-100 mb-8 max-w-2xl mx-auto">
             Entre em contato conosco e agende sua consulta
           </p>
-          <Link href="/contato">
-            <a className="btn-secondary inline-flex items-center gap-2">
-              Agendar Consulta
-            </a>
+          <Link href="/contato" className="btn-secondary inline-flex items-center gap-2">
+            Agendar Consulta
           </Link>
         </div>
       </section>

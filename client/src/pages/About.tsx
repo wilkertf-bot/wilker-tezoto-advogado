@@ -58,11 +58,15 @@ export default function About() {
               </p>
 
               <p className="text-gray-600 text-lg leading-relaxed mb-6">
-                Com formação sólida em Direito e experiência comprovada em diversas áreas jurídicas, Wilker Tezoto Ferreira dedica-se a oferecer assessoria jurídica de excelência. Sua atuação é marcada pela dedicação ao cliente, análise estratégica de cada caso e compromisso com resultados que protejam verdadeiramente seus interesses.
+                Wilker Tezoto Ferreira combina rigor técnico e visão estratégica para oferecer uma advocacia de excelência. Com foco na defesa intransigente dos interesses de seus clientes, cada caso é tratado como uma unidade estratégica, onde a profundidade jurídica se une a um planejamento preciso para alcançar resultados sólidos e seguros.
+              </p>
+
+              <p className="text-gray-600 text-lg leading-relaxed mb-6">
+                Sua atuação é alicerçada em três pilares fundamentais: ética, transparência e resolutividade. Mais do que o patrocínio de causas, Wilker entrega consultoria consultiva e contenciosa que antecipa riscos e protege o patrimônio e os direitos de quem confia em seu trabalho.
               </p>
 
               <p className="text-gray-600 text-lg leading-relaxed">
-                Acredita que a melhor relação entre advogado e cliente é aquela baseada em confiança, transparência e comunicação clara. Por isso, oferece atendimento direto e acompanhamento próximo em todas as etapas do processo.
+                O diferencial reside no atendimento personalizado: um acompanhamento próximo e humano, que traduz a complexidade jurídica em clareza e previsibilidade. É a advocacia exercida com o máximo de responsabilidade técnica e o compromisso absoluto com a melhor decisão jurídica.
               </p>
             </div>
           </div>

@@ -9,7 +9,7 @@ export default function Header() {
     { label: 'Home', href: '/' },
     { label: 'Serviços', href: '/servicos' },
     { label: 'O Escritório', href: '/escritorio' },
-    { label: 'Áreas de Atuação', href: '/areas' },
+    { label: 'Áreas de Atuação', href: '/areas-atuacao' },
     { label: 'Blog', href: '/blog' },
     { label: 'Contato', href: '/contato' },
   ];

@@ -20,6 +20,10 @@ import BlogPostTransito from "./pages/BlogPostTransito";
 import BlogPostPreventivo from "./pages/BlogPostPreventivo";
 import BlogPostFraude from "./pages/BlogPostFraude";
 import BlogPostSuperendividamento from "./pages/BlogPostSuperendividamento";
+import BlogPostTransitoDefesa from "./pages/BlogPostTransitoDefesa";
+import BlogPostConsumidorCompleto from "./pages/BlogPostConsumidorCompleto";
+import TransitoDefesaArticle from "./pages/blog/TransitoDefesaArticle";
+import DireitosConsumidorArticle from "./pages/blog/DireitosConsumidorArticle";
 import Contact from "./pages/Contact";
 
 function Router() {
@@ -41,8 +45,9 @@ function Router() {
           <Route path={"/blog/preventivo"} component={BlogPostPreventivo} />
           <Route path={"/blog/fraude"} component={BlogPostFraude} />
           <Route path={"/blog/superendividamento"} component={BlogPostSuperendividamento} />
-          <Route path={"/contato"} component={Contact} />
-          <Route path={"/:rest*"} component={NotFound} />
+          <Route path={"/blog/transito-defesa"} component={TransitoDefesaArticle} />
+          <Route path={"/blog/direitos-consumidor"} component={DireitosConsumidorArticle} />
+          <Route path={"/contato"} component={Contact} />          <Route path={"/:rest*"} component={NotFound} />
           {/* Final fallback route */}
           <Route component={NotFound} />
         </Switch>

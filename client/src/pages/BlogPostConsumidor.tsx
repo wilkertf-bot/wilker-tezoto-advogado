@@ -37,7 +37,7 @@ export default function BlogPostConsumidor() {
         <div className="container py-12">
           <div className="h-96 bg-gray-200 rounded-lg overflow-hidden">
             <img
-              src="https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/MhIUQNieXLZY0lFTeF48Jr-img-1_1770574698000_na1fn_Y29uc3VtaWRvci1kaXJlaXRvcy1hcnRpY2xl.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvbjgxTlVWU2h5WFZyNHkxaExieDlxcC9zYW5kYm94L01oSVVRTmllWExaWTBsRlRlRjQ4SnItaW1nLTFfMTc3MDU3NDY5ODAwMF9uYTFmbl9ZMjl1YzNWdGFXUnZjaTFrYVhKbGFYUnZjeTFoY25ScFkyeGwucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTkyMCxoXzE5MjAvZm9ybWF0LHdlYnAvcXVhbGl0eSxxXzgwIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NzYxNjAwfX19XX0_&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=VKkMJ4ZzSn-hWE-CfmBVcv1K1Bm1pm9~bJ9regZG5nK4~d8qGDgQU1igQOuL~G7AWTf0H-nrhduSsY-YGDQz3v7LWonK6nJgiMIEbVhGAk9tO9Eg3JkNdpnY83q~q~igizZfhATU~qFXOAzfLHTUkdPux5fWgkSNt9-0GnTfjQr7gcJCnDO1TCryWmlRrRRxFMx6cWh4GUMX17m60BM4Ubm5QwLcCAIe2zdtHNsEzVm0pkGqLPN4u9VNG7u1u3~l3SvB5oB4dYC7VOB61nCwgzEkQKnF46oeiowPGpfI0JStnDiUdGyuE3b~HcmG8TRyKMQ~3hdqc1GO-ZSPkwHczg__"
+              src="https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/NvpQS8bUhHRbflYNQ4bI3D-img-1_1770575916000_na1fn_Y29uc3VtaWRvci1ub3Zv.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvbjgxTlVWU2h5WFZyNHkxaExieDlxcC9zYW5kYm94L052cFFTOGJVaEhSYmZsWU5RNGJJM0QtaW1nLTFfMTc3MDU3NTkxNjAwMF9uYTFmbl9ZMjl1YzNWdGFXUnZjaTF1YjNadi5wbmc~eC1vc3MtcHJvY2Vzcz1pbWFnZS9yZXNpemUsd18xOTIwLGhfMTkyMC9mb3JtYXQsd2VicC9xdWFsaXR5LHFfODAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=EbpqwQ~Jqmk6A~xKF1Qibtc8gbWxSiMdHftaXNeZrczcPa3f4YFtEY-HatGO3pkL9PSAXYZP4Qx2pkomDGSd9hHcY55pPfq0DkHG78fG-2KPs5i7cB7ceL6RHmMSdZpcvc2NAfb1LqZY~f46K6Yb-oNOc1kNHj~x6tv-iiDRsNC35BYHeHGFCHxf6ksmEJXrOxCbHbN808LviVi5KnBUnMI9WjFZ-wM3alNfUDruNiX8epy0U85IwUoanDwbaW5xKezKt1BgUTTPJXSXRGUYhIn9pdH8tvfkT9C5PnsA6O21nUqoxeYYdvMhgmP21KRAEKBm0oOLDzUk5xQBkxv1Dw__"
               alt="Direito do Consumidor"
               className="w-full h-full object-cover"
             />
@@ -183,20 +183,22 @@ export default function BlogPostConsumidor() {
             Artigos Relacionados
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <article className="card-depth p-6 bg-white">
-              <span className="inline-block text-xs font-semibold text-[#5b9bd5] bg-blue-50 px-3 py-1 rounded-full mb-3">
-                Direito do Consumidor
-              </span>
-              <h3 className="font-serif text-xl font-bold text-[#1a2847] mb-3">
-                Direitos do Consumidor: O que você precisa saber
-              </h3>
-              <p className="text-gray-600 text-sm mb-4">
-                Conheça seus direitos como consumidor e como se proteger contra práticas abusivas.
-              </p>
-              <button className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm">
-                Leia Mais →
-              </button>
-            </article>
+            <Link href="/blog/direitos-consumidor" className="block">
+              <article className="card-depth p-6 bg-white hover:shadow-lg transition-shadow cursor-pointer h-full">
+                <span className="inline-block text-xs font-semibold text-[#5b9bd5] bg-blue-50 px-3 py-1 rounded-full mb-3">
+                  Direito do Consumidor
+                </span>
+                <h3 className="font-serif text-xl font-bold text-[#1a2847] mb-3">
+                  Direitos do Consumidor: O que você precisa saber
+                </h3>
+                <p className="text-gray-600 text-sm mb-4">
+                  Conheça seus direitos como consumidor e como se proteger contra práticas abusivas.
+                </p>
+                <span className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm">
+                  Leia Mais →
+                </span>
+              </article>
+            </Link>
 
             <article className="card-depth p-6 bg-white">
               <span className="inline-block text-xs font-semibold text-[#5b9bd5] bg-blue-50 px-3 py-1 rounded-full mb-3">

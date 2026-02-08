@@ -82,6 +82,22 @@ export default function Blog() {
       category: 'Direito do Consumidor',
       excerpt: 'Entenda seus direitos quando endividado e como o Judiciário protege consumidores em situação de superendividamento.',
       image: 'https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/MhIUQNieXLZY0lFTeF48Jr-img-4_1770574700000_na1fn_c3VwZXJlbmRpdmlkYW1lbnRvLWFydGljbGU.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80'
+    },
+    {
+      id: 11,
+      title: 'Infrações de Trânsito: Como se Defender',
+      date: '8 de Fevereiro de 2026',
+      category: 'Direito de Trânsito',
+      excerpt: 'Conheça seus direitos como motorista e saiba como recorrer adequadamente de infrações de trânsito.',
+      image: 'https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/37A5JEd9JzqqqEIcufAMDy-img-2_1770566531000_na1fn_dHJhbnNpdG8tYXJ0aWNsZQ.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80'
+    },
+    {
+      id: 12,
+      title: 'Direitos do Consumidor: O que você precisa saber',
+      date: '15 de Janeiro de 2026',
+      category: 'Direito do Consumidor',
+      excerpt: 'Conheça seus direitos fundamentais como consumidor e saiba como se proteger contra práticas abusivas.',
+      image: 'https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/NvpQS8bUhHRbflYNQ4bI3D-img-1_1770575910000_na1fn_Y29uc3VtaWRvci1ub3ZvLnBuZw__?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80'
     }
   ];
 
@@ -172,6 +188,16 @@ export default function Blog() {
                     </Link>
                   ) : article.id === 10 ? (
                     <Link href="/blog/superendividamento" className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors">
+                      Leia Mais
+                      <ArrowRight size={16} />
+                    </Link>
+                  ) : article.id === 11 ? (
+                    <Link href="/blog/transito-defesa" className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors">
+                      Leia Mais
+                      <ArrowRight size={16} />
+                    </Link>
+                  ) : article.id === 12 ? (
+                    <Link href="/blog/direitos-consumidor" className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors">
                       Leia Mais
                       <ArrowRight size={16} />
                     </Link>

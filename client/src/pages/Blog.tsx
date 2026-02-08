@@ -58,6 +58,30 @@ export default function Blog() {
       category: 'Direito de Trânsito',
       excerpt: 'Guia completo sobre infrações de trânsito, direitos do motorista e estratégias para contestar multas.',
       image: 'https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/37A5JEd9JzqqqEIcufAMDy-img-2_1770566531000_na1fn_dHJhbnNpdG8tYXJ0aWNsZQ.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvbjgxTlVWU2h5WFZyNHkxaExieDlxcC9zYW5kYm94LzM3QTVKRWQ5SnpxcXFFSWN1ZkFNRHktaW1nLTJfMTc3MDU2NjUzMTAwMF9uYTFmbl9kSEpoYm5OcGRHOHRZWEowYVdOc1pRLnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSx3XzE5MjAsaF8xOTIwL2Zvcm1hdCx3ZWJwL3F1YWxpdHkscV84MCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc2MTYwMH19fV19&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=r5RYGOPa1KKeAJ5fZE5-ptsbGsRdM~kPP9v6bInq72F6MqujT3MaThh7uYeN51ewnq2nrtNegF07beaqKvwsKNNBDpvriP8x3rn4ZqjopAWzSW4DKGN3E1OkZJxtF~xVFwaA9pzhQuSrToc93IOgCtEB-qMXr68aHGhdJUpqUvfSzNaPzo~ebjtUV03oxc55G87V~WGDw2trQnkOHcZogH3gV8Ok3UxMjhldFLHYqOIEtb8YO39l~eoED5SCu62LL1n5pi4GCql~D6ZpdqxB7b1guQl5d1yAnAJ0YcPTzm28ryj8AduoMPCMqBSlQgJz5GKEJnK4i7VlTWjDnzrTtw__'
+    },
+    {
+      id: 8,
+      title: 'Direito Preventivo: A Importância de se Precaver Juridicamente',
+      date: '8 de Fevereiro de 2026',
+      category: 'Direito Preventivo',
+      excerpt: 'Entenda por que antecipar problemas jurídicos é mais eficaz e econômico do que lidar com conflitos já instalados.',
+      image: 'https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/MhIUQNieXLZY0lFTeF48Jr-img-2_1770574697000_na1fn_cHJldmVudGl2by1sYXctYXJ0aWNsZQ.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80'
+    },
+    {
+      id: 9,
+      title: 'Golpes Digitais e Fraudes Bancárias: Seus Direitos e Proteção',
+      date: '8 de Fevereiro de 2026',
+      category: 'Direito do Consumidor',
+      excerpt: 'Entenda a responsabilidade dos bancos, seus direitos como consumidor e como se proteger de fraudes.',
+      image: 'https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/MhIUQNieXLZY0lFTeF48Jr-img-3_1770574703000_na1fn_ZnJhdWRlLWRpZ2l0YWwtYXJ0aWNsZQ.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80'
+    },
+    {
+      id: 10,
+      title: 'Superendividamento: Repactuação de Dívidas e Proteção Judicial',
+      date: '8 de Fevereiro de 2026',
+      category: 'Direito do Consumidor',
+      excerpt: 'Entenda seus direitos quando endividado e como o Judiciário protege consumidores em situação de superendividamento.',
+      image: 'https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/MhIUQNieXLZY0lFTeF48Jr-img-4_1770574700000_na1fn_c3VwZXJlbmRpdmlkYW1lbnRvLWFydGljbGU.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80'
     }
   ];
 
@@ -133,6 +157,21 @@ export default function Blog() {
                     </Link>
                   ) : article.id === 7 ? (
                     <Link href="/blog/transito" className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors">
+                      Leia Mais
+                      <ArrowRight size={16} />
+                    </Link>
+                  ) : article.id === 8 ? (
+                    <Link href="/blog/preventivo" className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors">
+                      Leia Mais
+                      <ArrowRight size={16} />
+                    </Link>
+                  ) : article.id === 9 ? (
+                    <Link href="/blog/fraude" className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors">
+                      Leia Mais
+                      <ArrowRight size={16} />
+                    </Link>
+                  ) : article.id === 10 ? (
+                    <Link href="/blog/superendividamento" className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors">
                       Leia Mais
                       <ArrowRight size={16} />
                     </Link>

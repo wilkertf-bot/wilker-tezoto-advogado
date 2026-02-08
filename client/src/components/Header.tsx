@@ -18,12 +18,12 @@ export default function Header() {
     <header className="bg-white border-b border-gray-200 sticky top-0 z-50 shadow-sm">
       <div className="container">
         {/* Logo Section */}
-        <div className="flex justify-center py-8 border-b border-gray-200">
+        <div className="flex justify-center py-3 border-b border-gray-200">
           <Link href="/">
             <img 
               src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663241351756/cbDJbnqRurqcTkSi.jpeg"
               alt="Wilker Tezoto Advogado"
-              className="h-40 w-auto hover:scale-110 transition-transform duration-300 cursor-pointer"
+              className="h-56 w-auto hover:scale-110 transition-transform duration-300 cursor-pointer"
             />
           </Link>
         </div>

@@ -152,6 +152,46 @@ export default function BlogPost() {
         </div>
       </section>
 
+      {/* Share Section */}
+      <section className="bg-white border-t border-b border-gray-200 py-12">
+        <div className="container max-w-3xl">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-6">
+            <div>
+              <h3 className="font-serif text-xl font-bold text-[#1a2847] mb-2">
+                Compartilhe este Artigo
+              </h3>
+              <p className="text-gray-600 text-sm">
+                Ajude outros a conhecer seus direitos jurídicos
+              </p>
+            </div>
+            <div className="flex gap-4">
+              <a
+                href={`https://wa.me/?text=Confira este artigo: Divórcio: Tudo o que você precisa saber - ${window.location.href}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 px-4 py-2 bg-green-500 hover:bg-green-600 text-white rounded-lg font-medium transition-colors"
+              >
+                <span>WhatsApp</span>
+              </a>
+              <a
+                href={`https://www.instagram.com/?url=${window.location.href}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 px-4 py-2 bg-pink-500 hover:bg-pink-600 text-white rounded-lg font-medium transition-colors"
+              >
+                <span>Instagram</span>
+              </a>
+              <a
+                href={`mailto:?subject=Confira este artigo: Divórcio: Tudo o que você precisa saber&body=${window.location.href}`}
+                className="flex items-center gap-2 px-4 py-2 bg-blue-500 hover:bg-blue-600 text-white rounded-lg font-medium transition-colors"
+              >
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Related Articles */}
       <section className="bg-gray-50 py-16">
         <div className="container">

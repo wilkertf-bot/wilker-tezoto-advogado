@@ -23,7 +23,7 @@ export default function Header() {
             <img 
               src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663241351756/cbDJbnqRurqcTkSi.jpeg"
               alt="Wilker Tezoto Advogado"
-              className="h-32 w-auto hover:scale-110 transition-transform duration-300 cursor-pointer"
+              className="h-40 w-auto hover:scale-110 transition-transform duration-300 cursor-pointer"
             />
           </Link>
         </div>

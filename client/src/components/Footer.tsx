@@ -21,23 +21,23 @@ export default function Footer() {
             <h4 className="font-serif font-semibold text-base mb-4">Links Rápidos</h4>
             <ul className="space-y-2">
               <li>
-                <Link href="/">
-                  <a className="text-gray-300 hover:text-white transition-colors text-sm">Home</a>
+                <Link href="/" className="text-gray-300 hover:text-white transition-colors text-sm inline-block">
+                  Home
                 </Link>
               </li>
               <li>
-                <Link href="/servicos">
-                  <a className="text-gray-300 hover:text-white transition-colors text-sm">Serviços</a>
+                <Link href="/servicos" className="text-gray-300 hover:text-white transition-colors text-sm inline-block">
+                  Serviços
                 </Link>
               </li>
               <li>
-                <Link href="/areas">
-                  <a className="text-gray-300 hover:text-white transition-colors text-sm">Áreas de Atuação</a>
+                <Link href="/areas" className="text-gray-300 hover:text-white transition-colors text-sm inline-block">
+                  Áreas de Atuação
                 </Link>
               </li>
               <li>
-                <Link href="/blog">
-                  <a className="text-gray-300 hover:text-white transition-colors text-sm">Blog</a>
+                <Link href="/blog" className="text-gray-300 hover:text-white transition-colors text-sm inline-block">
+                  Blog
                 </Link>
               </li>
             </ul>

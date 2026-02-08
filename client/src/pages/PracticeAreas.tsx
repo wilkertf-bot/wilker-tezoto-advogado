@@ -1,5 +1,5 @@
 import { Link } from 'wouter';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Mail } from 'lucide-react';
 
 export default function PracticeAreas() {
   const areas = [
@@ -157,11 +157,9 @@ export default function PracticeAreas() {
                   <p className="text-gray-600 leading-relaxed mb-6">
                     {area.benefit}
                   </p>
-                  <Link href="/contato">
-                    <a className="btn-primary inline-flex items-center gap-2 w-full justify-center">
-                      Solicitar Informações
-                      <ArrowRight size={18} />
-                    </a>
+                  <Link href="/contato" className="btn-primary inline-flex items-center gap-2 w-full justify-center">
+                    Solicitar Informações
+                    <ArrowRight size={18} />
                   </Link>
                 </div>
               </div>
@@ -183,11 +181,9 @@ export default function PracticeAreas() {
           <p className="text-xl text-gray-100 mb-8 max-w-2xl mx-auto">
             Entre em contato conosco e descubra como podemos ajudá-lo
           </p>
-          <Link href="/contato">
-            <a className="btn-secondary inline-flex items-center gap-2">
-              Agendar Consulta
-              <ArrowRight size={20} />
-            </a>
+          <Link href="/contato" className="btn-secondary inline-flex items-center gap-2">
+            Agendar Consulta
+            <ArrowRight size={20} />
           </Link>
         </div>
       </section>

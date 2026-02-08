@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { MapPin, Phone, Clock, Instagram, Star } from 'lucide-react';
+import { MapPin, Phone, Clock, Instagram, Star, Mail } from 'lucide-react';
 import { toast } from 'sonner';
 
 export default function Contact() {
@@ -145,6 +145,22 @@ export default function Contact() {
                         <strong>Seg-Sex:</strong> 09:00 - 18:00<br />
                         <strong>Sab-Dom:</strong> Fechado
                       </p>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Email */}
+                <div className="card-depth p-6">
+                  <div className="flex items-start gap-4">
+                    <Mail size={24} className="text-[#5b9bd5] flex-shrink-0 mt-1" />
+                    <div>
+                      <h3 className="font-serif font-bold text-[#1a2847] mb-2">Email</h3>
+                      <a
+                        href="mailto:wilkertf@adv.oabsp.org.br"
+                        className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm"
+                      >
+                        wilkertf@adv.oabsp.org.br
+                      </a>
                     </div>
                   </div>
                 </div>

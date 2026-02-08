@@ -43,9 +43,9 @@ export default function About() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-16">
             <div>
               <img
-                src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663241351756/GdDWKNrGUSVnjfoI.jpeg"
+                src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663241351756/saRzOExSkKERllXB.png"
                 alt="Wilker Tezoto Ferreira"
-                className="rounded-lg shadow-2xl"
+                className="rounded-lg shadow-2xl w-full h-auto"
               />
             </div>
 

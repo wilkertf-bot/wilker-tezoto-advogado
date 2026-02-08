@@ -34,6 +34,14 @@ export default function Blog() {
       category: 'Direito de Trânsito',
       excerpt: 'Saiba como recorrer de infrações de trânsito e proteger seus direitos como motorista.',
       image: 'https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/RDuscIyc4ixCpAIw2l9mhy-img-1_1770310630000_na1fn_aGVyby1iYW5uZXI.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvbjgxTlVWU2h5WFZyNHkxaExieDlxcC9zYW5kYm94L1JEdXNjSXljNGl4Q3BBSXcybDltaHktaW1nLTFfMTc3MDMxMDYzMDAwMF9uYTFmbl9hR1Z5YnkxaVlXNXVaWEkucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTkyMCxoXzE5MjAvZm9ybWF0LHdlYnAvcXVhbGl0eSxxXzgwIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NzYxNjAwfX19XX0_&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=F4na8-i27YmxfuT9YbPKxYoqWPpMKYyowhdqBR7y959YMaJ4yY5pQALNy9~9s1RQjtR~dov1WktApJgqN9H01bfWTIGxeoZxOihF7FE5tEw8I40FomynYs-rejhJArk6U-4ifNF1FbYhU1kcM1jMhMnv-ynT66YkAIlW85fzbHvrs8OeD5StmO2mulrmP5nL4QlSHpMc5M0vhur6SE8WxYzlvtWHeNvFM3saNw6s0cYYdUZJxQz4xNdGHiXRIlEBLw7OThsrg3cbsDgGVdlAarTWhVmd03OUxpJQwJ4~irE61nipnpXilVptk~YWcPzOnE2R-ORGqXeVt6ExaEcmeg__'
+    },
+    {
+      id: 5,
+      title: 'Guarda de Filhos: Compartilhada, Unilateral e suas Diferenças',
+      date: '15 de Janeiro de 2026',
+      category: 'Direito de Família',
+      excerpt: 'Entenda os tipos de guarda, direitos e deveres dos pais, e como a lei protege os interesses das crianças.',
+      image: 'https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/RDuscIyc4ixCpAIw2l9mhy-img-4_1770310619000_na1fn_bGVnYWwtY29uc3VsdGF0aW9u.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvbjgxTlVWU2h5WFZyNHkxaExieDlxcC9zYW5kYm94L1JEdXNjSXljNGl4Q3BBSXcybDltaHktaW1nLTRfMTc3MDMxMDYxOTAwMF9uYTFmbl9iR1ZuWVd3dFkyOXVjM1ZzZEdGMGFXOXUucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTkyMCxoXzE5MjAvZm9ybWF0LHdlYnAvcXVhbGl0eSxxXzgwIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NzYxNjAwfX19XX0_&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=Gk2O7QTaTe4WPKP6K8mnCHrWQVLOOXuOG-4taSh4WrUXpvvpao-10810I6K625yMmsHLs~L~qfo824nrJLnN0fWw7xycEc3RFDQ6Vd2HsKclBr6MnMVa7YJRvU0uLesq0XdmzcAZCoHPt5Avms4mXFOmgBpWPNZO3Xq2fi2r9~O1~TkPUtNLq2oG-3z3Hf1xvAxVcm5dezxfITVfF0chZKMXFbjLQhD21bOOubhbWrauZYQuq-hwEITgdP6AFlMwWkLZfVT9eOTwfEf~wxmESaLRwBhb7yUz7kR6gQEJnF-9kTOSwIS81woXwtEtGWt2Qgh8kXQ662q9iZGJhJ9pPw__'
     }
   ];
 
@@ -94,6 +102,11 @@ export default function Blog() {
                     </Link>
                   ) : article.id === 3 ? (
                     <Link href="/blog/pensao-alimenticia" className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors">
+                      Leia Mais
+                      <ArrowRight size={16} />
+                    </Link>
+                  ) : article.id === 5 ? (
+                    <Link href="/blog/guarda" className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors">
                       Leia Mais
                       <ArrowRight size={16} />
                     </Link>

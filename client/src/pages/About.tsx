@@ -102,7 +102,7 @@ export default function About() {
               {/* Mission */}
               <div className="card-depth p-8 text-center">
                 <div className="flex justify-center mb-6">
-                  <Handshake size={48} className="text-[#5b9bd5]" />
+                  <Handshake size={64} className="text-[#5b9bd5]" />
                 </div>
                 <h4 className="font-serif text-2xl font-bold text-[#1a2847] mb-4">
                   Missão
@@ -115,7 +115,7 @@ export default function About() {
               {/* Vision */}
               <div className="card-depth p-8 text-center">
                 <div className="flex justify-center mb-6">
-                  <Search size={48} className="text-[#5b9bd5]" />
+                  <Search size={64} className="text-[#5b9bd5]" />
                 </div>
                 <h4 className="font-serif text-2xl font-bold text-[#1a2847] mb-4">
                   Visão
@@ -128,7 +128,7 @@ export default function About() {
               {/* Values */}
               <div className="card-depth p-8 text-center">
                 <div className="flex justify-center mb-6">
-                  <Scale size={48} className="text-[#5b9bd5]" />
+                  <Scale size={64} className="text-[#5b9bd5]" />
                 </div>
                 <h4 className="font-serif text-2xl font-bold text-[#1a2847] mb-4">
                   Valores

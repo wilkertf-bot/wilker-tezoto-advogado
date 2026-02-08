@@ -37,7 +37,7 @@ export default function BlogPostGuarda() {
         <div className="container py-12">
           <div className="h-96 bg-gray-200 rounded-lg overflow-hidden">
             <img
-              src="https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/RDuscIyc4ixCpAIw2l9mhy-img-4_1770310619000_na1fn_bGVnYWwtY29uc3VsdGF0aW9u.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80"
+              src="https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/BIhQSodZhMdvXst6ajdlpP-img-3_1770566359000_na1fn_Z3VhcmRhLWZpbGhvcy1hcnRpY2xl.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvbjgxTlVWU2h5WFZyNHkxaExieDlxcC9zYW5kYm94L0JJaFFTb2RaaE1kdlhzdDZhamRscFAtaW1nLTNfMTc3MDU2NjM1OTAwMF9uYTFmbl9aM1ZoY21SaExXWnBiR2h2Y3kxaGNuUnBZMnhsLnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSx3XzE5MjAsaF8xOTIwL2Zvcm1hdCx3ZWJwL3F1YWxpdHkscV84MCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc2MTYwMH19fV19&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=hqWUpn4OvWaPKzWXepziEL55zKaT527~QMrDdETvVcXsfUPdbPyPabiKitfkCYbkDo2~lurlmlN68BoTBr3V26VAGx24e3PB~nOn1XaDgIa2ebLFgNOinXSzGt2npFtrKJb2nMcZQMty4WdcQl071EkjsMEZdta2egxvvZHMn6Atx1UnwVi4lDehKrONOq5tFTb8IsCoVSsF9hz6fHl3cLJBwe0MmsHU42d6M4Gxo9RQy3IuDHFDVIBQ7nokaRos9prNeTrSEXjhfggqL7GGRj5IQKqgF9cL89fIFn3YhTBEYURDigeRyT9-P0SMrSXLTcwryp~H4-R~HdhV7NwBcg__"
               alt="Guarda de Filhos"
               className="w-full h-full object-cover"
             />

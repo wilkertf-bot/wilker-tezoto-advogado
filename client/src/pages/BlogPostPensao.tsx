@@ -37,7 +37,7 @@ export default function BlogPostPensao() {
         <div className="container py-12">
           <div className="h-96 bg-gray-200 rounded-lg overflow-hidden">
             <img
-              src="https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/RDuscIyc4ixCpAIw2l9mhy-img-3_1770310622000_na1fn_anVzdGljZS1hYnN0cmFjdA.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80"
+              src="https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/BIhQSodZhMdvXst6ajdlpP-img-2_1770566367000_na1fn_cGVuc2FvLWFsaW1lbnRpY2lhLWFydGljbGU.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvbjgxTlVWU2h5WFZyNHkxaExieDlxcC9zYW5kYm94L0JJaFFTb2RaaE1kdlhzdDZhamRscFAtaW1nLTJfMTc3MDU2NjM2NzAwMF9uYTFmbl9jR1Z1YzJGdkxXRnNhVzFsYm5ScFkybGhMV0Z5ZEdsamJHVS5wbmc~eC1vc3MtcHJvY2Vzcz1pbWFnZS9yZXNpemUsd18xOTIwLGhfMTkyMC9mb3JtYXQsd2VicC9xdWFsaXR5LHFfODAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=Kf7oHeoCw~L4XM8enieJX6F0y5ELa4AD9saIOUFLF9aCqgGnDDet3SPQOO71fqweEAwvC0OAev2Ea3n6RbL5qpanJ7bYSoWWEcGozEnhHcXZjud95UlIk5oj2gFHXFOqIP5~xFO9jLR9mXCHByvepl1gH3OOfqslcrn7BONl1bPqU~YcgQoA21u13GweYCw7Kry7Irbg7RktWgyEnvOkZZHqRkUxoLImU~cr4D4gqZraEaXQQHgN39W6N1o3CgBliIO~DOEPNrul3kVVvAZF5W4iuydtQP4fPQOhvEZxiRHsW3Mo6Llg-h6NOt285~DO5iX7l38~~ZbfB7LOsd6sCw__"
               alt="Pensão Alimentícia"
               className="w-full h-full object-cover"
             />

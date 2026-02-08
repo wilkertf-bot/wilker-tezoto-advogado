@@ -57,15 +57,15 @@ export default function About() {
                 OAB SP 411.063
               </p>
 
-              <p className="text-gray-600 text-lg leading-relaxed mb-6">
+              <p className="text-gray-600 text-lg leading-relaxed mb-6 text-justify">
                 Wilker Tezoto Ferreira combina rigor técnico e visão estratégica para oferecer uma advocacia de excelência. Com foco na defesa intransigente dos interesses de seus clientes, cada caso é tratado como uma unidade estratégica, onde a profundidade jurídica se une a um planejamento preciso para alcançar resultados sólidos e seguros.
               </p>
 
-              <p className="text-gray-600 text-lg leading-relaxed mb-6">
+              <p className="text-gray-600 text-lg leading-relaxed mb-6 text-justify">
                 Sua atuação é alicerçada em três pilares fundamentais: ética, transparência e resolutividade. Mais do que o patrocínio de causas, Wilker entrega consultoria consultiva e contenciosa que antecipa riscos e protege o patrimônio e os direitos de quem confia em seu trabalho.
               </p>
 
-              <p className="text-gray-600 text-lg leading-relaxed">
+              <p className="text-gray-600 text-lg leading-relaxed text-justify">
                 O diferencial reside no atendimento personalizado: um acompanhamento próximo e humano, que traduz a complexidade jurídica em clareza e previsibilidade. É a advocacia exercida com o máximo de responsabilidade técnica e o compromisso absoluto com a melhor decisão jurídica.
               </p>
             </div>
@@ -83,7 +83,7 @@ export default function About() {
                   <h4 className="font-serif text-lg font-bold text-[#1a2847] mb-3">
                     {item.title}
                   </h4>
-                  <p className="text-gray-600 leading-relaxed">
+                  <p className="text-gray-600 leading-relaxed text-justify">
                     {item.description}
                   </p>
                 </div>
@@ -111,7 +111,7 @@ export default function About() {
                 <h4 className="font-serif text-2xl font-bold text-[#1a2847] mb-4">
                   Missão
                 </h4>
-                <p className="text-gray-600 leading-relaxed">
+                <p className="text-gray-600 leading-relaxed text-justify">
                   Total satisfação de nossos clientes, dentro dos mais estreitos valores éticos, eficazes e qualitativos.
                 </p>
               </div>
@@ -124,7 +124,7 @@ export default function About() {
                 <h4 className="font-serif text-2xl font-bold text-[#1a2847] mb-4">
                   Visão
                 </h4>
-                <p className="text-gray-600 leading-relaxed">
+                <p className="text-gray-600 leading-relaxed text-justify">
                   Ser referência na excelência e efetividade na solução de problemas jurídicos dos nossos clientes.
                 </p>
               </div>
@@ -137,7 +137,7 @@ export default function About() {
                 <h4 className="font-serif text-2xl font-bold text-[#1a2847] mb-4">
                   Valores
                 </h4>
-                <p className="text-gray-600 leading-relaxed">
+                <p className="text-gray-600 leading-relaxed text-justify">
                   Honestidade, comprometimento, profissionalismo qualidade e dedicação SEMPRE!
                 </p>
               </div>

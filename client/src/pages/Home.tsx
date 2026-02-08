@@ -1,5 +1,6 @@
 import { Link } from 'wouter';
 import { ArrowRight, Users, Shield, Briefcase, Scale } from 'lucide-react';
+import LatestNews from '@/components/LatestNews';
 
 export default function Home() {
   const services = [
@@ -195,7 +196,10 @@ export default function Home() {
         </div>
       </section>
 
-      {/* CTA Final Section */}
+       {/* Latest News */}
+      <LatestNews />
+
+      {/* CTA Final */}
       <section className="section-py bg-gradient-to-r from-[#1a2847] to-[#3d5a80] text-white">
         <div className="container text-center">
           <h2 className="font-serif text-4xl md:text-5xl font-bold mb-6">

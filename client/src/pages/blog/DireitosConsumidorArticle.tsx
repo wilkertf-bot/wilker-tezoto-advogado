@@ -1,9 +1,17 @@
 import { Link } from 'wouter';
 import { Mail, Instagram, MessageCircle, ArrowRight, AlertCircle, CheckCircle, Shield } from 'lucide-react';
+import Breadcrumb from '@/components/Breadcrumb';
 
 export default function DireitosConsumidorArticle() {
   return (
     <div className="min-h-screen bg-white">
+      {/* Breadcrumb */}
+      <Breadcrumb items={[
+        { label: 'Home', href: '/' },
+        { label: 'Blog', href: '/blog' },
+        { label: 'Direitos do Consumidor: O que você precisa saber' }
+      ]} />
+
       {/* Header */}
       <header className="bg-[#1a2847] text-white py-8">
         <div className="container">

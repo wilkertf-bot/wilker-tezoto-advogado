@@ -1,5 +1,6 @@
 import { ArrowRight } from 'lucide-react';
 import { Link } from 'wouter';
+import Breadcrumb from '@/components/Breadcrumb';
 
 export default function Blog() {
   const articles = [
@@ -103,6 +104,12 @@ export default function Blog() {
 
   return (
     <div className="min-h-screen">
+      {/* Breadcrumb */}
+      <Breadcrumb items={[
+        { label: 'Home', href: '/' },
+        { label: 'Blog' }
+      ]} />
+
       {/* Header */}
       <section className="bg-gradient-to-br from-[#1a2847] to-[#0f1620] text-white py-16 md:py-24">
         <div className="container">

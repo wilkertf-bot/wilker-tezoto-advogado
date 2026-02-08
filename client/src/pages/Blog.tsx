@@ -10,7 +10,7 @@ export default function Blog() {
       date: '15 de Janeiro de 2026',
       category: 'Direito do Consumidor',
       excerpt: 'Conheça seus direitos como consumidor e como se proteger contra práticas abusivas e produtos defeituosos.',
-      image: 'https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/RDuscIyc4ixCpAIw2l9mhy-img-3_1770310622000_na1fn_anVzdGljZS1hYnN0cmFjdA.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvbjgxTlVWU2h5WFZyNHkxaExieDlxcC9zYW5kYm94L1JEdXNjSXljNGl4Q3BBSXcybDltaHktaW1nLTNfMTc3MDMxMDYyMjAwMF9uYTFmbl9hblZ6ZEdsalpTMWhZbk4wY21GamRBLnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSx3XzE5MjAsaF8xOTIwL2Zvcm1hdCx3ZWJwL3F1YWxpdHkscV84MCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc2MTYwMH19fV19&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=Pq1NH1XapsSlEta4B8ZEwJZzIbI5cCxBLEVnhoGLjZ4zp-dJNaZXXafoBQXAdeah7qqHA~k9FzEvNLdDk-doO9z2M8scsWGvlWMrLtRmGL7oyDMMg8D1rvBZNtJSwlb2vVatECXlxEAvq4qu6ZX~lyk11aluiQEzi1SWflCzhhF-lrppKgwwrNb6fIawZPAyVKp2StDfpIEBYbSoAJBkVwngIKB2IUA6aglZ4xOi8zAb3IcGPMvJiJY0hJRho-wjfBW5nm991Q38XYnnyyfz6NEk5cgSrQVWryIY9RjAu-sLM-GX3tEWjGwEcBQNLXawh8Mf4BzQDCRA-bpJVZHm3A__'
+      image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1920&h=1920&fit=crop'
     },
     {
       id: 2,
@@ -26,7 +26,7 @@ export default function Blog() {
       date: '12 de Janeiro de 2026',
       category: 'Direito de Família',
       excerpt: 'Entenda como funciona a pensão alimentícia, quem tem direito e como calcular o valor justo.',
-      image: 'https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/RDuscIyc4ixCpAIw2l9mhy-img-3_1770310622000_na1fn_anVzdGljZS1hYnN0cmFjdA.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvbjgxTlVWU2h5WFZyNHkxaExieDlxcC9zYW5kYm94L1JEdXNjSXljNGl4Q3BBSXcybDltaHktaW1nLTNfMTc3MDMxMDYyMjAwMF9uYTFmbl9hblZ6ZEdsalpTMWhZbk4wY21GamRBLnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSx3XzE5MjAsaF8xOTIwL2Zvcm1hdCx3ZWJwL3F1YWxpdHkscV84MCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc2MTYwMH19fV19&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=Pq1NH1XapsSlEta4B8ZEwJZzIbI5cCxBLEVnhoGLjZ4zp-dJNaZXXafoBQXAdeah7qqHA~k9FzEvNLdDk-doO9z2M8scsWGvlWMrLtRmGL7oyDMMg8D1rvBZNtJSwlb2vVatECXlxEAvq4qu6ZX~lyk11aluiQEzi1SWflCzhhF-lrppKgwwrNb6fIawZPAyVKp2StDfpIEBYbSoAJBkVwngIKB2IUA6aglZ4xOi8zAb3IcGPMvJiJY0hJRho-wjfBW5nm991Q38XYnnyyfz6NEk5cgSrQVWryIY9RjAu-sLM-GX3tEWjGwEcBQNLXawh8Mf4BzQDCRA-bpJVZHm3A__'
+      image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1920&h=1920&fit=crop'
     },
     {
       id: 4,

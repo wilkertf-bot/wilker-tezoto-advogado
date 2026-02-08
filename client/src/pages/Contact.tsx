@@ -364,6 +364,43 @@ export default function Contact() {
         </div>
       </section>
 
+      {/* Google Maps Section */}
+      <section className="section-py bg-white">
+        <div className="container">
+          <div className="text-center mb-12">
+            <h2 className="font-serif text-4xl md:text-5xl font-bold text-[#1a2847] mb-4">
+              Nos Encontre
+            </h2>
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+              Visite nosso escritorio em Sao Paulo
+            </p>
+          </div>
+          
+          <div className="rounded-lg overflow-hidden shadow-lg">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.5849889267!2d-46.4756!3d-23.5505!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8b8b8b8b9%3A0x8b8b8b8b8b8b8b8b!2sPraca%20Vieira%20do%20Couto%2C%2090%20-%20Jardim%20Vila%20Formosa%2C%20Sao%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1234567890"
+              width="100%"
+              height="450"
+              style={{ border: 0 }}
+              allowFullScreen={true}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+          </div>
+          
+          <div className="mt-8 text-center">
+            <a
+              href="https://www.google.com/maps/place/Praca+Vieira+do+Couto,+90+-+Jardim+Vila+Formosa,+Sao+Paulo+-+SP/@-23.5505,-46.4756,15z"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block text-[#5b9bd5] hover:text-[#3d7ab8] font-medium transition-colors"
+            >
+              Abrir no Google Maps
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* Testimonials Section */}
       <section className="section-py bg-[#f9fafb]">
         <div className="container">

@@ -27,6 +27,8 @@ import TransitoDefesaArticle from "./pages/blog/TransitoDefesaArticle";
 import DireitosConsumidorArticle from "./pages/blog/DireitosConsumidorArticle";
 import GolpesDigitaisArticle from "./pages/blog/GolpesDigitaisArticle";
 import SuperendividamentoArticle from "./pages/blog/SuperendividamentoArticle";
+import DivorcioArticle from "./pages/blog/DivorcioArticle";
+import PensaoArticle from "./pages/blog/PensaoArticle";
 import Contact from "./pages/Contact";
 
 function Router() {
@@ -52,6 +54,8 @@ function Router() {
           <Route path={"/blog/golpes-digitais"} component={GolpesDigitaisArticle} />
           <Route path={"/blog/superendividamento-novo"} component={SuperendividamentoArticle} />
           <Route path={"/contato"} component={Contact} />          <Route path={"/:rest*"} component={NotFound} />
+          <Route path={"/blog/divorcio-novo"} component={DivorcioArticle} />
+          <Route path={"/blog/pensao-alimenticia-novo"} component={PensaoArticle} />
           {/* Final fallback route */}
           <Route component={NotFound} />
         </Switch>

@@ -159,12 +159,12 @@ export default function Blog() {
 
                   {/* Read More Link */}
                   {article.id === 2 ? (
-                    <Link href="/blog/divorcio" className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors">
+                    <Link href="/blog/divorcio-novo" className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors">
                       Leia Mais
                       <ArrowRight size={16} />
                     </Link>
                   ) : article.id === 3 ? (
-                    <Link href="/blog/pensao-alimenticia" className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors">
+                    <Link href="/blog/pensao-alimenticia-novo" className="text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors">
                       Leia Mais
                       <ArrowRight size={16} />
                     </Link>

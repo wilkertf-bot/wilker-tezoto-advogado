@@ -14,27 +14,27 @@ export default function LatestNews() {
   const newsItems: NewsItem[] = [
     {
       id: 1,
-      title: 'Nova Lei de Proteção de Dados: O que Muda para Consumidores',
-      excerpt: 'Entenda as novas regulamentações de privacidade e como elas afetam seus direitos como consumidor.',
-      date: '7 de Fevereiro de 2026',
-      category: 'Legislação',
-      link: '#'
+      title: 'Direitos do Consumidor: O que você precisa saber',
+      excerpt: 'Conheça seus direitos fundamentais como consumidor e saiba como se proteger contra práticas abusivas.',
+      date: '15 de Janeiro de 2026',
+      category: 'Direito do Consumidor',
+      link: '/blog/direitos-consumidor'
     },
     {
       id: 2,
-      title: 'STF Reconhece Direito a Revisão de Pensão Alimentícia',
-      excerpt: 'Supremo Tribunal Federal estabelece novo precedente sobre revisão de valores de pensão alimentícia em casos de mudança de circunstâncias.',
-      date: '5 de Fevereiro de 2026',
-      category: 'Jurisprudência',
-      link: '#'
+      title: 'Infrações de Trânsito: Como se Defender',
+      excerpt: 'Conheça seus direitos como motorista e saiba como recorrer adequadamente de infrações de trânsito.',
+      date: '8 de Fevereiro de 2026',
+      category: 'Direito de Trânsito',
+      link: '/blog/transito-defesa'
     },
     {
       id: 3,
-      title: 'Multas de Trânsito: Novo Sistema de Pontuação em Discussão',
-      excerpt: 'Governo federal discute reforma no sistema de pontuação de infrações de trânsito para motoristas.',
-      date: '3 de Fevereiro de 2026',
-      category: 'Direito de Trânsito',
-      link: '#'
+      title: 'Golpes Digitais e Fraudes Bancárias: Seus Direitos e Proteção',
+      excerpt: 'Entenda a responsabilidade dos bancos, seus direitos como consumidor e como se proteger de fraudes.',
+      date: '8 de Fevereiro de 2026',
+      category: 'Direito do Consumidor',
+      link: '/blog/golpes-digitais'
     }
   ];
 
@@ -69,9 +69,12 @@ export default function LatestNews() {
                         {item.date}
                       </span>
                     </div>
-                    <h3 className="font-serif text-xl font-bold text-[#1a2847] mb-2 hover:text-[#5b9bd5] transition-colors">
+                    <Link
+                      href={item.link}
+                      className="font-serif text-xl font-bold text-[#1a2847] mb-2 hover:text-[#5b9bd5] transition-colors cursor-pointer block"
+                    >
                       {item.title}
-                    </h3>
+                    </Link>
                     <p className="text-gray-600 text-justify leading-relaxed">
                       {item.excerpt}
                     </p>

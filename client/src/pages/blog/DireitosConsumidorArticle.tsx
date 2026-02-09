@@ -32,7 +32,7 @@ export default function DireitosConsumidorArticle() {
       {/* Featured Image */}
       <div className="w-full h-96 bg-gray-200 overflow-hidden">
         <img
-          src="https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/NvpQS8bUhHRbflYNQ4bI3D-img-1_1770575910000_na1fn_Y29uc3VtaWRvci1ub3ZvLnBuZw__?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80"
+          src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1920&h=1920&fit=crop"
           alt="Direitos do Consumidor"
           className="w-full h-full object-cover"
         />

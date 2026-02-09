@@ -1,8 +1,12 @@
 import { Link } from 'wouter';
+import { useEffect } from 'react';
 import { ArrowRight, Users, Shield, Briefcase, Scale } from 'lucide-react';
 import LatestNews from '@/components/LatestNews';
 
 export default function Home() {
+  useEffect(() => {
+    document.title = 'Advogado em São Paulo - Direito Civil, Família e Consumidor';
+  }, []);
   const services = [
     {
       title: 'Direito Civil',

@@ -84,11 +84,9 @@ export default function Home() {
                 Assessoria jurídica personalizada, responsável e estratégica para proteger seus interesses
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
-                <Link href="/contato">
-                  <a className="btn-primary inline-flex items-center justify-center gap-2">
-                    Agende uma Consulta
-                    <ArrowRight size={20} />
-                  </a>
+                <Link href="/contato" className="btn-primary inline-flex items-center justify-center gap-2">
+                  Agende uma Consulta
+                  <ArrowRight size={20} />
                 </Link>
                 <a
                   href="https://wa.me/5511978960781"

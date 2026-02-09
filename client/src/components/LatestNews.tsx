@@ -58,7 +58,10 @@ export default function LatestNews() {
                 className="bg-white p-6 rounded-lg border border-gray-200 hover:shadow-lg transition-shadow"
               >
                 <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4">
-                  <div className="flex-grow">
+                  <Link
+                    href={item.link}
+                    className="flex-grow block group"
+                  >
                     <div className="flex flex-wrap items-center gap-3 mb-3">
                       <span className="inline-flex items-center gap-1 text-xs font-semibold text-[#5b9bd5] bg-blue-50 px-3 py-1 rounded-full">
                         <Briefcase size={14} />
@@ -69,22 +72,16 @@ export default function LatestNews() {
                         {item.date}
                       </span>
                     </div>
-                    <Link
-                      href={item.link}
-                      className="font-serif text-xl font-bold text-[#1a2847] mb-2 hover:text-[#5b9bd5] transition-colors cursor-pointer block"
-                    >
+                    <h3 className="font-serif text-xl font-bold text-[#1a2847] mb-2 group-hover:text-[#5b9bd5] transition-colors">
                       {item.title}
-                    </Link>
+                    </h3>
                     <p className="text-gray-600 text-justify leading-relaxed">
                       {item.excerpt}
                     </p>
-                  </div>
-                  <Link
-                    href={item.link}
-                    className="flex-shrink-0 text-[#5b9bd5] hover:text-[#3d7ab8] font-medium text-sm flex items-center gap-2 transition-colors whitespace-nowrap mt-4 md:mt-0"
-                  >
-                    Saiba Mais
-                    <ArrowRight size={16} />
+                    <div className="flex items-center gap-2 text-[#5b9bd5] group-hover:text-[#3d7ab8] font-medium text-sm mt-4 transition-colors">
+                      Saiba Mais
+                      <ArrowRight size={16} />
+                    </div>
                   </Link>
                 </div>
               </article>

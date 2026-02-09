@@ -37,7 +37,7 @@ export default function BlogPostPreventivo() {
         <div className="container py-12">
           <div className="h-96 bg-gray-200 rounded-lg overflow-hidden">
             <img
-              src="https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/MhIUQNieXLZY0lFTeF48Jr-img-2_1770574697000_na1fn_cHJldmVudGl2by1sYXctYXJ0aWNsZQ.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvbjgxTlVWU2h5WFZyNHkxaExieDlxcC9zYW5kYm94L01oSVVRTmllWExaWTBsRlRlRjQ4SnItaW1nLTJfMTc3MDU3NDY5NzAwMF9uYTFmbl9jSEpsZG1WdWRHbDJieTFzWVhjdFlYSjBhV05zWlEucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTkyMCxoXzE5MjAvZm9ybWF0LHdlYnAvcXVhbGl0eSxxXzgwIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NzYxNjAwfX19XX0_&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=eOEqbcNxohQ5VIzhuefJGeIX~8u4CkCB~oi0H6WX-8zZcoR4VbBVtj9X9HyOzrUfJ5JxRjlHYgx5ObkMeLaOxd7brWpz~AZuvS9dlmwK8tTXvY3BnthH3U3hjqUFbw5gPuExj6kSw-iENSwjdJs5rMlYtX90CO4YBtFFFjsWITy8POczcksur~qT4syTeTrnXW~PkqRKVCfXW49PGAFShtRya-8X7M-cE7aQBhKSHbJw7t1kSx2WcT1HLdLJq~v-It7Rha3OvPxj5ZgF3KvgGB3pYsbRVdGR6CBLLovMu5Pae97mSqHyl0DJrKVvgLFIQPYbpYCyJdqqmF0t~L-9dw__"
+              src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1920&h=1920&fit=crop"
               alt="Direito Preventivo"
               className="w-full h-full object-cover"
             />

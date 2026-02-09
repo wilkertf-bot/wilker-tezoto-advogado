@@ -6,11 +6,11 @@ export default function Blog() {
   const articles = [
     {
       id: 1,
-      title: 'Direitos do Consumidor: O que você precisa saber',
-      date: '15 de Janeiro de 2026',
+      title: 'Superendividamento: Repactuação de Dívidas e Proteção Judicial',
+      date: '8 de Fevereiro de 2026',
       category: 'Direito do Consumidor',
-      excerpt: 'Conheça seus direitos como consumidor e como se proteger contra práticas abusivas e produtos defeituosos.',
-      image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1920&h=1920&fit=crop'
+      excerpt: 'Entenda seus direitos quando endividado e como o Judiciário protege consumidores em situação de superendividamento.',
+      image: 'https://private-us-east-1.manuscdn.com/sessionFile/n81NUVShyXVr4y1hLbx9qp/sandbox/MhIUQNieXLZY0lFTeF48Jr-img-4_1770574700000_na1fn_c3VwZXJlbmRpdmlkYW1lbnRvLWFydGljbGU.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80'
     },
     {
       id: 2,

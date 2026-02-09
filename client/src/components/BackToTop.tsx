@@ -33,7 +33,7 @@ export default function BackToTop() {
       {isVisible && (
         <button
           onClick={scrollToTop}
-          className="fixed bottom-24 right-6 bg-[#5b9bd5] hover:bg-[#3d7ab8] text-white rounded-full p-3 shadow-lg transition-all duration-300 z-40"
+          className="fixed bottom-40 right-6 bg-[#5b9bd5] hover:bg-[#3d7ab8] text-white rounded-full p-3 shadow-lg transition-all duration-300 z-40 md:bottom-24"
           aria-label="Voltar ao topo"
           title="Voltar ao topo"
         >

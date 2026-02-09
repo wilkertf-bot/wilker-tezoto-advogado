@@ -29,6 +29,7 @@ import GolpesDigitaisArticle from "./pages/blog/GolpesDigitaisArticle";
 import SuperendividamentoArticle from "./pages/blog/SuperendividamentoArticle";
 import DivorcioArticle from "./pages/blog/DivorcioArticle";
 import PensaoArticle from "./pages/blog/PensaoArticle";
+import PlanoSaudeArticle from "./pages/blog/PlanoSaudeArticle";
 import Contact from "./pages/Contact";
 
 function Router() {
@@ -52,7 +53,7 @@ function Router() {
           <Route path={"/blog/transito-defesa"} component={TransitoDefesaArticle} />
           <Route path={"/blog/direitos-consumidor"} component={DireitosConsumidorArticle} />
           <Route path={"/blog/golpes-digitais"} component={GolpesDigitaisArticle} />
-          <Route path={"/blog/superendividamento-novo"} component={SuperendividamentoArticle} />
+          <Route path={"/blog/superendividamento-novo"} component={SuperendividamentoArticle} />          <Route path={"/blog/plano-saude"} component={PlanoSaudeArticle} />
           <Route path={"/contato"} component={Contact} />          <Route path={"/:rest*"} component={NotFound} />
           <Route path={"/blog/divorcio-novo"} component={DivorcioArticle} />
           <Route path={"/blog/pensao-alimenticia-novo"} component={PensaoArticle} />

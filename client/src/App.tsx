@@ -31,6 +31,7 @@ import DivorcioArticle from "./pages/blog/DivorcioArticle";
 import PensaoArticle from "./pages/blog/PensaoArticle";
 import PlanoSaudeArticle from "./pages/blog/PlanoSaudeArticle";
 import Contact from "./pages/Contact";
+import SEOSchema from "./components/SEOSchema";
 
 function Router() {
   return (
@@ -76,6 +77,7 @@ function App() {
         // switchable
       >
         <TooltipProvider>
+          <SEOSchema />
           <Toaster />
           <Router />
         </TooltipProvider>

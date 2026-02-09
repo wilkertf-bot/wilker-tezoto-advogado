@@ -29,7 +29,7 @@ export default function Header() {
   ];
 
   return (
-    <header className={`bg-white border-b border-gray-200 sticky top-0 z-50 transition-shadow duration-300 ${
+    <header className={`bg-white border-b border-gray-200 z-50 transition-shadow duration-300 ${
       hasScroll ? 'shadow-lg' : 'shadow-sm'
     }`}>
       <div className="container">

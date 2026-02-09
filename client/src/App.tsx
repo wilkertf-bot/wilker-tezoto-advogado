@@ -32,6 +32,7 @@ import PensaoArticle from "./pages/blog/PensaoArticle";
 import PlanoSaudeArticle from "./pages/blog/PlanoSaudeArticle";
 import Contact from "./pages/Contact";
 import SEOSchema from "./components/SEOSchema";
+import GoogleAnalytics from "./components/GoogleAnalytics";
 
 function Router() {
   return (
@@ -77,6 +78,7 @@ function App() {
         // switchable
       >
         <TooltipProvider>
+          <GoogleAnalytics />
           <SEOSchema />
           <Toaster />
           <Router />

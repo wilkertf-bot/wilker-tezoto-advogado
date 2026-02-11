@@ -1,6 +1,6 @@
 import { Link } from 'wouter';
 import Breadcrumb from '@/components/Breadcrumb';
-import { ArrowRight, MessageCircle, Mail } from 'lucide-react';
+import { ArrowRight, MessageCircle, Mail, Instagram } from 'lucide-react';
 
 export default function PensaoArticle() {
   return (
@@ -249,15 +249,32 @@ export default function PensaoArticle() {
           {/* Share Section */}
           <section className="border-t border-gray-200 pt-8">
             <p className="font-bold text-[#1a2847] mb-4">Compartilhe este artigo:</p>
-            <div className="flex gap-4">
-              <button className="flex items-center gap-2 text-[#5b9bd5] hover:text-[#3d7ab8] transition-colors">
-                <MessageCircle size={20} />
+            <div className="flex gap-4 flex-wrap">
+              <a
+                href="https://wa.me/?text=Confira este artigo sobre Pensão Alimentícia: Direitos e Obrigações - https://wilkertezoto.com/blog/pensao"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded transition-colors"
+              >
+                <MessageCircle size={18} />
                 WhatsApp
-              </button>
-              <button className="flex items-center gap-2 text-[#5b9bd5] hover:text-[#3d7ab8] transition-colors">
-                <Mail size={20} />
+              </a>
+              <a
+                href="https://instagram.com/share?url=https://wilkertezoto.com/blog/pensao&quote=Confira este artigo sobre Pensão Alimentícia: Direitos e Obrigações"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 bg-pink-500 hover:bg-pink-600 text-white px-4 py-2 rounded transition-colors"
+              >
+                <Instagram size={18} />
+                Instagram
+              </a>
+              <a
+                href="mailto:?subject=Pensão Alimentícia: Direitos e Obrigações&body=Confira este artigo sobre Pensão Alimentícia: Direitos e Obrigações - https://wilkertezoto.com/blog/pensao"
+                className="flex items-center gap-2 bg-gray-600 hover:bg-gray-700 text-white px-4 py-2 rounded transition-colors"
+              >
+                <Mail size={18} />
                 Email
-              </button>
+              </a>
             </div>
           </section>
 

@@ -478,7 +478,7 @@ export default function DireitosConsumidorArticle() {
                 WhatsApp
               </a>
               <a
-                href="https://instagram.com"
+                href="https://instagram.com/share?url=https://wilkertezoto.com/blog/direitos-consumidor&quote=Confira este artigo sobre Direitos do Consumidor: O que você precisa saber"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 bg-pink-500 hover:bg-pink-600 text-white px-4 py-2 rounded transition-colors"

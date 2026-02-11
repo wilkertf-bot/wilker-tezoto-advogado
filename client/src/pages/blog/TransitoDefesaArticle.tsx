@@ -413,7 +413,7 @@ export default function TransitoDefesaArticle() {
                 WhatsApp
               </a>
               <a
-                href="https://instagram.com"
+                href="https://instagram.com/share?url=https://wilkertezoto.com/blog/transito-defesa&quote=Confira este artigo sobre Infrações de Trânsito: Como se Defender"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 bg-pink-500 hover:bg-pink-600 text-white px-4 py-2 rounded transition-colors"

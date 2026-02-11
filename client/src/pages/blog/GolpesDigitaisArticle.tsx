@@ -1,6 +1,6 @@
 import { Link } from 'wouter';
 import Breadcrumb from '@/components/Breadcrumb';
-import { MessageCircle, Mail, Shield, AlertCircle } from 'lucide-react';
+import { MessageCircle, Mail, Shield, AlertCircle, Instagram } from 'lucide-react';
 
 export default function GolpesDigitaisArticle() {
   const shareOnWhatsApp = () => {
@@ -13,6 +13,12 @@ export default function GolpesDigitaisArticle() {
     const subject = "Artigo: Golpes Digitais e Fraudes Bancárias";
     const body = `Confira este artigo importante sobre proteção contra fraudes:\n\n${window.location.href}`;
     window.open(`mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`);
+  };
+
+  const shareOnInstagram = () => {
+    const text = "Confira este artigo sobre Golpes Digitais e Fraudes Bancárias";
+    const url = "https://wilkertezoto.com/blog/golpes-digitais";
+    window.open(`https://instagram.com/share?url=${encodeURIComponent(url)}&quote=${encodeURIComponent(text)}`, '_blank');
   };
 
   return (
@@ -272,6 +278,13 @@ export default function GolpesDigitaisArticle() {
               >
                 <Mail size={20} />
                 Email
+              </button>
+              <button
+                onClick={shareOnInstagram}
+                className="flex items-center gap-2 px-6 py-3 bg-pink-500 text-white rounded-lg hover:bg-pink-600 transition-colors font-medium"
+              >
+                <Instagram size={20} />
+                Instagram
               </button>
             </div>
           </div>

@@ -1,6 +1,6 @@
 import Breadcrumb from '@/components/Breadcrumb';
 import { Link } from 'wouter';
-import { ArrowRight, Phone, Mail } from 'lucide-react';
+import { ArrowRight, Phone, Mail, Instagram, MessageCircle } from 'lucide-react';
 
 export default function PlanoSaudeArticle() {
   return (
@@ -204,6 +204,38 @@ export default function PlanoSaudeArticle() {
               </a>
             </div>
           </div>
+
+          {/* Share Section */}
+          <section className="border-t border-gray-200 pt-8 mt-12">
+            <p className="font-bold text-[#1a2847] mb-4">Compartilhe este artigo:</p>
+            <div className="flex gap-4 flex-wrap">
+              <a
+                href="https://wa.me/?text=Confira este artigo sobre Plano de Saúde Não Pode Negar Internação - https://wilkertezoto.com/blog/plano-saude"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded transition-colors"
+              >
+                <MessageCircle size={18} />
+                WhatsApp
+              </a>
+              <a
+                href="https://instagram.com/share?url=https://wilkertezoto.com/blog/plano-saude&quote=Confira este artigo sobre Plano de Saúde Não Pode Negar Internação"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 bg-pink-500 hover:bg-pink-600 text-white px-4 py-2 rounded transition-colors"
+              >
+                <Instagram size={18} />
+                Instagram
+              </a>
+              <a
+                href="mailto:?subject=Plano de Saúde Não Pode Negar Internação&body=Confira este artigo sobre Plano de Saúde Não Pode Negar Internação - https://wilkertezoto.com/blog/plano-saude"
+                className="flex items-center gap-2 bg-gray-600 hover:bg-gray-700 text-white px-4 py-2 rounded transition-colors"
+              >
+                <Mail size={18} />
+                Email
+              </a>
+            </div>
+          </section>
 
           {/* Related Articles */}
           <div className="mt-12 pt-8 border-t border-gray-300">
